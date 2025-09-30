@@ -1,0 +1,92 @@
+---
+title: "Mobile Feast Analytics: Presentation"
+author: "Team [Team Name]"
+date: "`r Sys.Date()`"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    center: true
+    toc: false
+execute:
+  warning: false
+  message: false
+---
+
+
+---
+
+# Executive Summary
+```{r}
+# ...existing code...
+```
+
+---
+
+# Analysis of Assigned Question
+## Data Exploration
+```{r}
+# ...existing code...
+```
+
+---
+
+# Design Iteration
+## Initial Visualization
+```{r}
+# ...existing code...
+```
+## Issues Identified
+- ...
+
+---
+
+## Refined Visualization
+```{r}
+# ...existing code...
+```
+## Design Decisions & Rationale
+- Encoding choices (Munzner's What/Why/How)
+  - Audience considerations (Yau)
+  - Data-ink ratio, chartjunk removal (Tufte)
+
+---
+
+# Final Visualization
+```{r}
+# ...existing code...
+```
+## Key Insights
+- ...
+
+---
+
+# Reflection
+## Lessons Learned
+- ...
+
+---
+
+# Appendix
+```{r}
+# ...existing code...
+```
+
+---
+
+
+
+
+# Reflection
+## Lessons Learned
+- ...
+
+---
+
+
+# Appendix
+```{r}
+# ...existing code...
+```
+

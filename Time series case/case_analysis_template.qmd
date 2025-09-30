@@ -1,0 +1,96 @@
+---
+title: "Mobile Feast Analytics: Food Truck Visualization Analysis"
+author: "Team [Team Name]"
+date: "`r Sys.Date()`"
+format:
+  html:
+    code-fold: true
+    code-tools: true
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    theme: cosmo
+    embed-resources: true
+execute:
+  warning: false
+  message: false
+---
+
+# Executive Summary
+
+```{r}
+# ...existing code...
+```
+
+# Part 1: Deep Analysis of Selected Question
+
+## Question [X]
+### Data Exploration
+```{r}
+# ...existing code...
+```
+
+### Visualization 1: [Descriptive Title]
+
+### Visualization 1
+```{r}
+# ...existing code...
+```
+
+### Visualization 2: [Descriptive Title]
+
+### Visualization 2
+```{r}
+# ...existing code...
+```
+
+### Visualization 3: [Descriptive Title] (Optional)
+
+### Visualization 3 (Optional)
+```{r}
+# ...existing code...
+```
+
+### Design Iteration Process
+
+
+# Part 2: Analysis of Required Questions
+
+## Question 4
+```{r}
+# ...existing code...
+```
+### Visualization 4A
+```{r}
+# ...existing code...
+```
+### Visualization 4B
+```{r}
+# ...existing code...
+```
+## Question 5
+```{r}
+# ...existing code...
+```
+### Visualization 5A
+```{r}
+# ...existing code...
+```
+### Visualization 5B
+```{r}
+# ...existing code...
+```
+
+# Part 3: Reflection on Visualization Design
+
+## Reflection
+```{r}
+# ...existing code...
+```
+
+# Appendix: Technical Notes
+
+## Appendix
+```{r}
+# ...existing code...
+```
